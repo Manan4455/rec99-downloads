@@ -1,6 +1,6 @@
 # rec99 — Android recording app
 
-**Current version: 1.7**
+**Current version: 1.8**
 
 [Download rec99 APK](https://raw.githubusercontent.com/Manan4455/rec99-downloads/main/rec99.apk)
 
